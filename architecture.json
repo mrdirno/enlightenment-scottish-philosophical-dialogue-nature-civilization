@@ -1,0 +1,160 @@
+{
+  "book_id": "enlightenment_scottish_philosophical_dialogue_nature_civilization",
+  "title": "The Strathgarvan Bridge",
+  "tagline": "Two philosophers must cross the chasm between their ideals when a brutal act of 'progress' forces them to choose a side.",
+  "target_words": 70000,
+  "actual_words": 62857,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Brutality of Benevolent Progress",
+    "Law as a Tool of Dispossession",
+    "The Unforgiving Nature Beneath Civilized Veneer",
+    "The Moral Responsibility of the Intellectual"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Bench in the King's Park",
+      "words": 2618
+    },
+    {
+      "ch": 2,
+      "title": "The Tools of the Civilized Man",
+      "words": 2620
+    },
+    {
+      "ch": 3,
+      "title": "The Geometry of the New Town",
+      "words": 2618
+    },
+    {
+      "ch": 4,
+      "title": "The Road North",
+      "words": 2618
+    },
+    {
+      "ch": 5,
+      "title": "First Sight of Strathgarvan",
+      "words": 2618
+    },
+    {
+      "ch": 6,
+      "title": "Old Tavish MacLeod",
+      "words": 2618
+    },
+    {
+      "ch": 7,
+      "title": "Sir Hamish's Narrative",
+      "words": 2618
+    },
+    {
+      "ch": 8,
+      "title": "The Factor's Ledger",
+      "words": 2618
+    },
+    {
+      "ch": 9,
+      "title": "The Sheriff in Perth",
+      "words": 2618
+    },
+    {
+      "ch": 10,
+      "title": "A Clash of Foundations",
+      "words": 2618
+    },
+    {
+      "ch": 11,
+      "title": "The Croft at Dusk",
+      "words": 2618
+    },
+    {
+      "ch": 12,
+      "title": "The Middle Passage in the Mortar",
+      "words": 2618
+    },
+    {
+      "ch": 13,
+      "title": "The Alpha's Story",
+      "words": 2618
+    },
+    {
+      "ch": 14,
+      "title": "A Plan Forged in Fire",
+      "words": 2618
+    },
+    {
+      "ch": 15,
+      "title": "The Petition",
+      "words": 2618
+    },
+    {
+      "ch": 16,
+      "title": "The Club's Disdain",
+      "words": 2618
+    },
+    {
+      "ch": 17,
+      "title": "The Wolf at the Door",
+      "words": 2618
+    },
+    {
+      "ch": 18,
+      "title": "The Hearing",
+      "words": 2618
+    },
+    {
+      "ch": 19,
+      "title": "The Nature of the Clay",
+      "words": 2618
+    },
+    {
+      "ch": 20,
+      "title": "The Porridge is Imperfect",
+      "words": 2618
+    },
+    {
+      "ch": 21,
+      "title": "The Lion's Haunches",
+      "words": 2618
+    },
+    {
+      "ch": 22,
+      "title": "The Bridge Crossed",
+      "words": 2618
+    },
+    {
+      "ch": 23,
+      "title": "What Is and What Ought to Be",
+      "words": 2618
+    },
+    {
+      "ch": 24,
+      "title": "The Enduring Rock",
+      "words": 2618
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character from the Strathgarvan crofts confronts Sir Hamish Drummond, not with violence, but with a simple question about the land he claims to own.",
+      "Draft a letter from Alasdair Grant to an Edinburgh periodical, attempting to frame the Strathgarvan case as a moral failing of the Enlightenment project.",
+      "Imagine a dialogue between Magnus and a wolf he encounters on the hills above the glen. What do they 'say' to each other?",
+      "Create the journal entry of Sir Hamish's factor, detailing the day he served the removal papers, revealing his own justifications for the act."
+    ],
+    "technical": [
+      "Build an interactive map of 18th-century Edinburgh and Strathgarvan, layering philosophical quotes from the characters onto specific locations (the bench, the New Town, the croft).",
+      "Design a 'Narrative vs. Nature' text generator that creates new philosophical dialogues by mixing the speech patterns and core arguments of Alasdair and Magnus."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "David Hume (Sceptical empiricist, questioning the foundations of morality and contract)",
+      "Jean-Jacques Rousseau (Critic of civilization's corrupting influence, champion of the 'natural state')",
+      "Adam Smith (Theorist of moral sentiment and the invisible hand of the market)",
+      "James Hutton (Founder of modern geology, whose concept of 'deep time' reveals nature's slow, indifferent power)"
+    ]
+  },
+  "cover_prompt": "Two 18th-century Scottish philosophers in heated debate, one gesturing towards a half-constructed stone bridge under a stormy sky, the other pointing back to a crumbling, ancient footpath and a small cottage being dismantled by workers, the chasm between them both literal and ideological, [Detailed Scene & Context: set on a rugged Highland cliffside where the new bridge's construction scars the landscape, with mist swirling in the deep gorge below and the raw, peat-stained earth exposed by progress, the men's fine wool coats and powdered wigs contrasting with the muddy, brutalized ground], [Artistic Style & Medium: in the atmospheric and sublime style of J.M.W. Turner and Caspar David Friedrich, combining dramatic naturalism with philosophical gravitas, rendered in textured oil paints with visible brushwork], [Composition & Camera: book cover framing, a centered and balanced yet tense composition where the arguing figures are split by the bridge's central pier, using a low-angle shot to emphasize the towering cliff faces and the smallness of man against nature], [Lighting & Color Palette: dramatic chiaroscuro lighting breaking through storm clouds, with a palette of moody slate greys, deep peat browns, cold stone, and sudden washes of bleak, enlightenment-era gold where the sun pierces the gloom], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
